@@ -32,7 +32,7 @@ src/
 │
 ├── assets/
 │
-├── components/ # Shared reusable components
+├── components/
 │ ├── layout/
 │ │ ├── Navbar.jsx
 │ │ └── CartSidebar.jsx
@@ -40,7 +40,7 @@ src/
 │ └── ui/
 │ └── ProductCardSkeleton.jsx
 │
-├── features/ # Feature-based structure
+├── features/
 │ ├── product/
 │ │ ├── ProductInfo.jsx
 │ │ ├── ProductTabs.jsx

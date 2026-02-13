@@ -35,13 +35,3 @@ product-catalog/
 └── README.md
 
 ---
-
-## 🚀 How To Run (Development)
-
-### 1️⃣ Run Backend
-
-```bash
-cd server
-pnpm install
-pnpm dev
-```
